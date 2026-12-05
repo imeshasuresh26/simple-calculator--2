@@ -325,6 +325,10 @@ button:nth-child(15) {
 ## OUTPUT
 
 The Simple Calculator application displays a calculator interface with number buttons, arithmetic operators, a clear button, and an equal button. It accepts user input and displays the calculated result.
+<img width="1917" height="1013" alt="Screenshot 2026-12-05 140845" src="https://github.com/user-attachments/assets/365094b9-0388-4aa8-9211-10b16c6249c3" />
+<img width="590" height="712" alt="Screenshot 2026-12-05 140859" src="https://github.com/user-attachments/assets/75118396-0d58-4abf-9e94-f1dc8fc1dcd9" />
+
+<img width="480" height="707" alt="Screenshot 2026-12-05 140907" src="https://github.com/user-attachments/assets/2e6d8ded-4451-4a04-ac3b-71001c526b00" />
 
 ---
 
